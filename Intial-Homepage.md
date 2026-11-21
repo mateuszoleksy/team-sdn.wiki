@@ -8,8 +8,6 @@ Built with the Ryu controller and the Mininet simulator.
 
 ## Topology: 4 switches, 9 hosts
 
-## Topology: 4 switches, 9 hosts
-
 ```mermaid
 graph TD
     s1(("s1 (core)"))
